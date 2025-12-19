@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>MyCompany | Fullstack Project</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar">
+    <div class="logo">MyCompany</div>
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#clients">Clients</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="/admin">Admin</a></li>
+    </ul>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+    <h1>We Build Digital Solutions</h1>
+    <p>Spring Boot | Java | HTML | css</p>
+    <button class="hero-btn">Get Started</button>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section" id="projects">
+    <h2>Our Projects</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150">
+            <h3>Website Design</h3>
+            <p>Corporate website design project</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/250x150">
+            <h3>Mobile App</h3>
+            <p>Android mobile app development</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CLIENTS ================= -->
+<section class="section bg-light" id="clients">
+    <h2>Happy Clients</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://via.placeholder.com/100">
+            <h3>John Doe</h3>
+            <p>CEO, ABC Corp</p>
+        </div>
+
+        <div class="card">
+            <img src="https://via.placeholder.com/100">
+            <h3>Jane Smith</h3>
+            <p>Manager, XYZ Ltd</p>
+        </div>
+    </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form action="/contact" method="post">
+        <input name="fullName" placeholder="Full Name" required>
+        <input name="email" type="email" placeholder="Email" required>
+        <input name="mobile" placeholder="Mobile" required>
+        <input name="city" placeholder="City" required>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- ================= SUBSCRIBE ================= -->
+<section class="section bg-dark">
+    <h2>Subscribe Newsletter</h2>
+    <form action="/subscribe" method="post" class="subscribe-form">
+        <input name="email" placeholder="Your Email">
+        <button>Subscribe</button>
+    </form>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2025 MyCompany | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
