@@ -29,20 +29,13 @@
 <!-- ================= PROJECTS ================= -->
 <section class="section" id="projects">
     <h2>Our Projects</h2>
-
-    <div class="cards">
-        <div class="card">
-            <img src="https://via.placeholder.com/250x150">
-            <h3>Website Design</h3>
-            <p>Corporate website design project</p>
-        </div>
-
-        <div class="card">
-            <img src="https://via.placeholder.com/250x150">
-            <h3>Mobile App</h3>
-            <p>Android mobile app development</p>
-        </div>
+<div class="cards">
+    <div class="card" th:each="p : ${projects}">
+        <img th:src="${p.image}" alt="Project Image">
+        <h3 th:text="${p.name}"></h3>
+        <p th:text="${p.description}"></p>
     </div>
+</div>
 </section>
 
 <!-- ================= CLIENTS ================= -->
@@ -50,18 +43,12 @@
     <h2>Happy Clients</h2>
 
     <div class="cards">
-        <div class="card">
-            <img src="https://via.placeholder.com/100">
-            <h3>John Doe</h3>
-            <p>CEO, ABC Corp</p>
-        </div>
-
-        <div class="card">
-            <img src="https://via.placeholder.com/100">
-            <h3>Jane Smith</h3>
-            <p>Manager, XYZ Ltd</p>
-        </div>
+    <div class="card" th:each="c : ${clients}">
+        <img th:src="${c.image}" alt="Client Image">
+        <h3 th:text="${c.name}"></h3>
+        <p th:text="${c.designation}"></p>
     </div>
+</div>
 </section>
 
 <!-- ================= CONTACT ================= -->

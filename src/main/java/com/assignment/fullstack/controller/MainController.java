@@ -44,13 +44,13 @@ public class MainController {
         return "admin";
     }
 
-    @PostMapping("/addProject")
+    @PostMapping("/admin/project")
     public String addProject(Project project) {
         projectRepo.save(project);
         return "redirect:/admin";
     }
 
-    @PostMapping("/addClient")
+    @PostMapping("/admin/client")
     public String addClient(Client client) {
         clientRepo.save(client);
         return "redirect:/admin";
